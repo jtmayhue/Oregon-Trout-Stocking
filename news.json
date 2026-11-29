@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-26T10:04:26+00:00",
+ "generated": "2026-11-29T09:29:51+00:00",
  "show_days": 14,
  "sources": {
   "odfw_news": "ok (54)",
   "odfw_report": "ok (1)",
   "oha_algae": "ok (51)",
   "wdfw_news": "ok (8)",
-  "wdfw_plants": "ok (14)"
+  "wdfw_plants": "ok (13)"
  },
  "items": [
   {
@@ -168,16 +168,6 @@
    "date": "2026-10-30",
    "url": "https://myodfw.com/news/rogue-basin-south-coast-winter-steelhead-anglers-validation-and-harvest-tags-sale-beginning",
    "_src": "odfw_news"
-  },
-  {
-   "id": "08c12a3d28ed",
-   "state": "OR",
-   "kind": "algae",
-   "source": "Oregon Health Authority",
-   "title": "Toxic algae precaution: Eckman Lake",
-   "date": "2026-10-29",
-   "url": "https://content.govdelivery.com/accounts/ORHA/bulletins/430fa75",
-   "_src": "oha_algae"
   },
   {
    "id": "502c75b89a28",
@@ -348,16 +338,6 @@
    "date": "2026-11-03",
    "url": "https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-five-days-razor-clam-digs-copalis-and-mocrocks-beaches-beginning-saturday-nov-7-0",
    "_src": "wdfw_news"
-  },
-  {
-   "id": "7e5b2d41238e",
-   "state": "WA",
-   "kind": "stocking",
-   "source": "WDFW stocking report",
-   "title": "500 trout stocked at Munn Lake",
-   "date": "2026-10-30",
-   "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
-   "_src": "wdfw_plants"
   }
  ]
 }
