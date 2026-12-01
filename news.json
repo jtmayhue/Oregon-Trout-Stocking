@@ -1,14 +1,24 @@
 {
- "generated": "2026-11-30T10:39:09+00:00",
+ "generated": "2026-12-01T06:09:07+00:00",
  "show_days": 14,
  "sources": {
   "odfw_news": "ok (54)",
   "odfw_report": "ok (1)",
-  "oha_algae": "ok (51)",
+  "oha_algae": "ok (50)",
   "wdfw_news": "ok (8)",
-  "wdfw_plants": "ok (13)"
+  "wdfw_plants": "ok (15)"
  },
  "items": [
+  {
+   "id": "d3119eebca76",
+   "state": "OR",
+   "kind": "algae",
+   "source": "Oregon Health Authority",
+   "title": "Toxic algae precaution: Detroit Reservoir",
+   "date": "2026-11-30",
+   "url": "https://content.govdelivery.com/accounts/ORHA/bulletins/4348cb0",
+   "_src": "oha_algae"
+  },
   {
    "id": "ecdf828904d2",
    "state": "OR",
@@ -90,16 +100,6 @@
    "_src": "odfw_news"
   },
   {
-   "id": "8d0355e723b2",
-   "state": "OR",
-   "kind": "algae",
-   "source": "Oregon Health Authority",
-   "title": "Toxic algae advisory: Detroit Reservoir",
-   "date": "2026-11-16",
-   "url": "https://content.govdelivery.com/accounts/ORHA/bulletins/433052f",
-   "_src": "oha_algae"
-  },
-  {
    "id": "fa852741e394",
    "state": "OR",
    "kind": "news",
@@ -150,11 +150,31 @@
    "_src": "odfw_news"
   },
   {
-   "id": "502c75b89a28",
+   "id": "179829048cde",
    "state": "WA",
    "kind": "stocking",
    "source": "WDFW stocking report",
-   "title": "8,880 trout stocked at American Lake, Blue Lake and 2 more waters",
+   "title": "850 trout stocked at Lewis Co Prk Pond South",
+   "date": "2026-11-27",
+   "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
+   "_src": "wdfw_plants"
+  },
+  {
+   "id": "301b6d3e384e",
+   "state": "WA",
+   "kind": "stocking",
+   "source": "WDFW stocking report",
+   "title": "1,500 trout stocked at Carlisle Lake",
+   "date": "2026-11-26",
+   "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
+   "_src": "wdfw_plants"
+  },
+  {
+   "id": "a6fad9a75e6f",
+   "state": "WA",
+   "kind": "stocking",
+   "source": "WDFW stocking report",
+   "title": "14,080 trout stocked at American Lake, Blue Lake and 6 more waters",
    "date": "2026-11-25",
    "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
    "_src": "wdfw_plants"
@@ -170,11 +190,11 @@
    "_src": "wdfw_news"
   },
   {
-   "id": "3256e7f8b70b",
+   "id": "6aeb99c2b7f7",
    "state": "WA",
    "kind": "stocking",
    "source": "WDFW stocking report",
-   "title": "4,046 trout stocked at Cranberry Lake, Harts Lake and 3 more waters",
+   "title": "6,846 trout stocked at Cranberry Lake, Fort Borst Prk Derby and 6 more waters",
    "date": "2026-11-24",
    "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
    "_src": "wdfw_plants"
