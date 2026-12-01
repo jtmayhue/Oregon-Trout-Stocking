@@ -82,6 +82,23 @@ def test_wa_names():
     assert n("GISSBURG PD NORTH (SNOH)") == "Gissburg Pond North"
     assert n("BEAVER LKS (KING) T24") == "Beaver Lakes"
     assert n("FIO RITO LK-N (KITT)") == "Fio Rito Lake North"
+    assert n("I-82 PD #4 (YAKI)") == "I-82 Pond #4"
+    assert n("LK ST CLAIR (THUR)") == "Lake St. Clair"
+    assert news.wa_county("BLACK LK (PACI)") == "Pacific"
+    assert news.wa_county("JUMPOFF JOE LK (STEVENS)") == "Stevens"
+    assert news.wa_county("CRANBERRY CR 05.0390") == ""
+
+
+def test_wdfw_plants_same_name_two_counties():
+    row = ('<tr><td class="views-field-lake-stocked"><a href="#">{}</a></td>'
+           '<td class="views-field-stock-date">Nov 23, 2026</td>'
+           '<td class="views-field-num-fish">{}</td></tr>')
+    html = ("<table><tbody>" + row.format("BLACK LK (PACI)", "1,900")
+            + row.format("BLACK LK (THUR)", "3,045") + row.format("BLACK LK (THUR)", "5")
+            + "</tbody></table>")
+    got = news.wdfw_plants(html)
+    assert got[0]["title"] == ("4,950 trout stocked at Black Lake (Pacific County) "
+                               "and Black Lake (Thurston County)")
 
 
 def test_wdfw_plants():
