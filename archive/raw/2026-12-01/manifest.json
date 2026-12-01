@@ -1,0 +1,51 @@
+[
+  {
+    "zone": "northwest-zone",
+    "url": "https://myodfw.com/recreation-report/fishing-report/northwest-zone",
+    "sha256": "9a30549f10952e2ef3e7506e573ee8416f162c333cf7a42bcc7da218fb64b22c",
+    "changed": true,
+    "bytes": 83108
+  },
+  {
+    "zone": "southwest-zone",
+    "url": "https://myodfw.com/recreation-report/fishing-report/southwest-zone",
+    "sha256": "a0b4a4265f2e1afbe2790c5e709dfbbc84690fdf4944585e040b8ec816881826",
+    "changed": true,
+    "bytes": 105043
+  },
+  {
+    "zone": "willamette-zone",
+    "url": "https://myodfw.com/recreation-report/fishing-report/willamette-zone",
+    "sha256": "ba6438eba5603d0317f009ae18db86c59c343c9cd12fc0d1749fc671175f6c17",
+    "changed": true,
+    "bytes": 101738
+  },
+  {
+    "zone": "central-zone",
+    "url": "https://myodfw.com/recreation-report/fishing-report/central-zone",
+    "sha256": "eb1354eae997e42ead239a0ca3103a48dcea5ac94794304478b189b9cb431d41",
+    "changed": true,
+    "bytes": 80793
+  },
+  {
+    "zone": "northeast-zone",
+    "url": "https://myodfw.com/recreation-report/fishing-report/northeast-zone",
+    "sha256": "6f7dbeb0de1058dabba0621dbe9fd1d69e4b37394c810e31f8d35118e1374368",
+    "changed": true,
+    "bytes": 82904
+  },
+  {
+    "zone": "southeast-zone",
+    "url": "https://myodfw.com/recreation-report/fishing-report/southeast-zone",
+    "sha256": "351a184ac38252b297acdd37101b830b86bcb3e71fe2b4bdc366094687348b92",
+    "changed": true,
+    "bytes": 83013
+  },
+  {
+    "zone": "snake-zone",
+    "url": "https://myodfw.com/recreation-report/fishing-report/snake-zone",
+    "sha256": "a72d7c3c96294562e7444e036af59faadc19cbc087e667fde83d73e817eceaae",
+    "changed": true,
+    "bytes": 81740
+  }
+]
