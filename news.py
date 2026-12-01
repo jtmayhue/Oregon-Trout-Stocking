@@ -192,7 +192,8 @@ def wa_water_name(raw: str) -> str:
     """'BALLINGER LK (SNOH)' -> 'Ballinger Lake'; 'SILVER LK (SNOH) T28' -> 'Silver Lake';
     'CRANBERRY CR 05.0390' -> 'Cranberry Creek'."""
     s = re.sub(r"\([^)]*\)", " ", raw)               # county code
-    s = re.sub(r"\b(T\d+|\d+(\.\d+)?)\b", " ", s)     # township / stream numbers
+    s = re.sub(r"\b(T\d+|\d+\.\d+)\b", " ", s)          # township / stream catalog numbers
+    #   (plain numbers stay: 'I-82 PD #4' -> 'I-82 Pond #4')
     def word(w: str) -> str:
         up = w.upper().strip(",")
         if up in _ABBR:
@@ -204,6 +205,30 @@ def wa_water_name(raw: str) -> str:
             return "-".join(word(p) for p in parts)
         return w.capitalize() if w.isupper() else w
     return " ".join(word(w) for w in s.split())
+
+
+_WA_COUNTIES = [
+    "Adams", "Asotin", "Benton", "Chelan", "Clallam", "Clark", "Columbia", "Cowlitz",
+    "Douglas", "Ferry", "Franklin", "Garfield", "Grant", "Grays Harbor", "Island",
+    "Jefferson", "King", "Kitsap", "Kittitas", "Klickitat", "Lewis", "Lincoln", "Mason",
+    "Okanogan", "Pacific", "Pend Oreille", "Pierce", "San Juan", "Skagit", "Skamania",
+    "Snohomish", "Spokane", "Stevens", "Thurston", "Wahkiakum", "Walla Walla", "Whatcom",
+    "Whitman", "Yakima"]
+
+
+def wa_county(raw: str) -> str:
+    """'BLACK LK (PACI)' -> 'Pacific'; WDFW shortens county names in parentheses.
+    Returns '' when the row has no county."""
+    m = re.search(r"\(([^)]*)\)", raw)
+    if not m:
+        return ""
+    code = re.sub(r"[^A-Z]", "", m.group(1).upper())
+    if not code:
+        return ""
+    for c in _WA_COUNTIES:
+        if c.upper().replace(" ", "").startswith(code):
+            return c
+    return m.group(1).strip().title()
 
 
 def _join_names(names: list[str]) -> str:
@@ -232,14 +257,22 @@ def wdfw_plants(html: str) -> list[dict]:
             continue
         if not date:
             continue
-        d = days.setdefault(date, {"fish": 0, "names": []})
+        d = days.setdefault(date, {"fish": 0, "waters": []})
         d["fish"] += n
-        name = wa_water_name(clean(lake.get_text()))
-        if name not in d["names"]:
-            d["names"].append(name)
+        raw = clean(lake.get_text())
+        water = (wa_water_name(raw), wa_county(raw))
+        if water not in d["waters"]:
+            d["waters"].append(water)
     out = []
     for date, d in sorted(days.items(), reverse=True):
-        title = f"{d['fish']:,} trout stocked at {_join_names(d['names'])}"
+        # Two different waters with the same name on one day (Black Lake in Pacific
+        # and in Thurston County) get their county, so neither is lost in the count.
+        counts: dict[str, int] = {}
+        for name, _ in d["waters"]:
+            counts[name] = counts.get(name, 0) + 1
+        names = [f"{name} ({county} County)" if counts[name] > 1 and county else name
+                 for name, county in d["waters"]]
+        title = f"{d['fish']:,} trout stocked at {_join_names(names)}"
         out.append(item("WA", "stocking", "WDFW stocking report", title, date, WDFW_PLANTS))
     return out
 
