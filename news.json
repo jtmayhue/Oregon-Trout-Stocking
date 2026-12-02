@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:17:42+00:00",
+ "generated": "2026-12-02T23:24:46+00:00",
  "show_days": 14,
  "sources": {
   "odfw_news": "ok (54)",
@@ -9,6 +9,76 @@
   "wdfw_plants": "ok (16)"
  },
  "items": [
+  {
+   "id": "6eca7f5f9d62",
+   "state": "OR",
+   "kind": "algae",
+   "source": "Oregon Health Authority",
+   "title": "Toxic algae precaution lifted: Cold Springs Reservoir",
+   "date": "2026-12-02",
+   "url": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/blue-greenalgaeadvisories.aspx",
+   "_src": "oha_algae"
+  },
+  {
+   "id": "553542ff9052",
+   "state": "OR",
+   "kind": "algae",
+   "source": "Oregon Health Authority",
+   "title": "Toxic algae precaution lifted: Dexter Reservoir",
+   "date": "2026-12-02",
+   "url": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/blue-greenalgaeadvisories.aspx",
+   "_src": "oha_algae"
+  },
+  {
+   "id": "e9e3c75fc380",
+   "state": "OR",
+   "kind": "algae",
+   "source": "Oregon Health Authority",
+   "title": "Toxic algae precaution lifted: Gerber Reservoir",
+   "date": "2026-12-02",
+   "url": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/blue-greenalgaeadvisories.aspx",
+   "_src": "oha_algae"
+  },
+  {
+   "id": "7d1c0d7f0163",
+   "state": "OR",
+   "kind": "algae",
+   "source": "Oregon Health Authority",
+   "title": "Toxic algae precaution lifted: Hyatt Lake",
+   "date": "2026-12-02",
+   "url": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/blue-greenalgaeadvisories.aspx",
+   "_src": "oha_algae"
+  },
+  {
+   "id": "c4be3014bab8",
+   "state": "OR",
+   "kind": "algae",
+   "source": "Oregon Health Authority",
+   "title": "Toxic algae precaution lifted: McKay Reservoir",
+   "date": "2026-12-02",
+   "url": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/blue-greenalgaeadvisories.aspx",
+   "_src": "oha_algae"
+  },
+  {
+   "id": "0495c82d678e",
+   "state": "OR",
+   "kind": "algae",
+   "source": "Oregon Health Authority",
+   "title": "Toxic algae precaution lifted: Owyhee Reservoir",
+   "date": "2026-12-02",
+   "url": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/blue-greenalgaeadvisories.aspx",
+   "_src": "oha_algae"
+  },
+  {
+   "id": "85196161a310",
+   "state": "OR",
+   "kind": "algae",
+   "source": "Oregon Health Authority",
+   "title": "Toxic algae precaution lifted: Unity Reservoir",
+   "date": "2026-12-02",
+   "url": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/blue-greenalgaeadvisories.aspx",
+   "_src": "oha_algae"
+  },
   {
    "id": "f1d04a9041de",
    "state": "OR",
@@ -137,26 +207,6 @@
    "title": "UPDATE: Leaburg Hatchery closed to public access through Nov. 20",
    "date": "2026-11-13",
    "url": "https://myodfw.com/news/update-leaburg-hatchery-closed-public-access-through-nov-20",
-   "_src": "odfw_news"
-  },
-  {
-   "id": "827df3d34a27",
-   "state": "OR",
-   "kind": "algae",
-   "source": "Oregon Health Authority",
-   "title": "Toxic algae precaution: Brownlee Reservoir, Powder Arm",
-   "date": "2026-11-03",
-   "url": "https://content.govdelivery.com/accounts/ORHA/bulletins/4316e33",
-   "_src": "oha_algae"
-  },
-  {
-   "id": "66b79e7ffa79",
-   "state": "OR",
-   "kind": "news",
-   "source": "ODFW",
-   "title": "Gear restrictions extended on Chetco, Winchuck rivers",
-   "date": "2026-11-02",
-   "url": "https://myodfw.com/news/gear-restrictions-extended-chetco-winchuck-rivers",
    "_src": "odfw_news"
   },
   {
