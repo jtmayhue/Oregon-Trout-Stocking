@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:08:33+00:00",
+ "generated": "2026-12-02T13:17:42+00:00",
  "show_days": 14,
  "sources": {
   "odfw_news": "ok (54)",
@@ -9,6 +9,16 @@
   "wdfw_plants": "ok (16)"
  },
  "items": [
+  {
+   "id": "f1d04a9041de",
+   "state": "OR",
+   "kind": "news",
+   "source": "ODFW",
+   "title": "Recreational crab fishery closed from Cape Lookout to Tahkenitch Creek",
+   "date": "2026-12-01",
+   "url": "https://myodfw.com/news/recreational-crab-fishery-closed-cape-lookout-tahkenitch-creek",
+   "_src": "odfw_news"
+  },
   {
    "id": "d3119eebca76",
    "state": "OR",
@@ -150,6 +160,16 @@
    "_src": "odfw_news"
   },
   {
+   "id": "0713beb4064e",
+   "state": "WA",
+   "kind": "news",
+   "source": "WDFW",
+   "title": "WDFW approves seven days of razor clam digs at Copalis, Mocrocks, and Twin Harbors beaches beginning Saturday, Dec. 5",
+   "date": "2026-12-01",
+   "url": "https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-seven-days-razor-clam-digs-copalis-mocrocks-and-twin-harbors-beaches-beginning",
+   "_src": "wdfw_news"
+  },
+  {
    "id": "fcce1451340a",
    "state": "WA",
    "kind": "stocking",
@@ -210,11 +230,11 @@
    "_src": "wdfw_plants"
   },
   {
-   "id": "bdfac3f35a58",
+   "id": "ed06b2d9abc4",
    "state": "WA",
    "kind": "stocking",
    "source": "WDFW stocking report",
-   "title": "18,671 trout stocked at Battle Ground Lake, Black Lake and 14 more waters",
+   "title": "18,671 trout stocked at Battle Ground Lake, Black Lake (Pacific County) and 15 more waters",
    "date": "2026-11-23",
    "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
    "_src": "wdfw_plants"
@@ -338,16 +358,6 @@
    "date": "2026-11-04",
    "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
    "_src": "wdfw_plants"
-  },
-  {
-   "id": "433bab96a92a",
-   "state": "WA",
-   "kind": "news",
-   "source": "WDFW",
-   "title": "WDFW approves five days of razor clam digs at Copalis and Mocrocks beaches beginning Saturday, Nov. 7",
-   "date": "2026-11-03",
-   "url": "https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-five-days-razor-clam-digs-copalis-and-mocrocks-beaches-beginning-saturday-nov-7-0",
-   "_src": "wdfw_news"
   }
  ]
 }
