@@ -3,7 +3,8 @@
 Confirmed stockings from ODFW's Recreation Report tables.
 
 Since mid-October 2026 the zone fishing reports carry a "Trout Stocking" table
-(Week, Hatchery, Zone, Location, Legals, 1 LB, Trophy) in place of the old
+(Week, Hatchery, Zone, Location, Legals, 1 LB, Trophy, and since late November
+Brood) in place of the old
 per-water prose. Those rows are what was actually stocked, and they already
 differ from the planned schedule (Hagg Lake got 9,000 the week of Nov 2 against
 a plan of 4,100 on Oct 19; Cottage Grove, Dexter and Dorena got fish the
@@ -75,7 +76,8 @@ def parse_page(html: str) -> list[dict]:
                          "zone": row.get("ZONE", ""), "location": loc,
                          "legals": num(row.get("LEGALS")),
                          "one_lb": num(row.get("1 LB")),
-                         "trophy": num(row.get("TROPHY"))})
+                         "trophy": num(row.get("TROPHY")),
+                         "brood": num(row.get("BROOD"))})   # column added late Nov 2026
     return rows
 
 
@@ -120,7 +122,7 @@ def main():
             continue
         for r in rows:
             key = (r["week"], " ".join(tokens(r["location"])),
-                   r["legals"], r["one_lb"], r["trophy"])
+                   r["legals"], r["one_lb"], r["trophy"], r["brood"])
             if key in found:
                 found[key]["last_seen"] = max(found[key]["last_seen"], snap)
                 found[key]["first_seen"] = min(found[key]["first_seen"], snap)
@@ -131,7 +133,7 @@ def main():
     rows = sorted(found.values(), key=lambda r: (r["week"], r["location"]))
     out = Path(a.out)
     with open(out, "w", newline="") as f:
-        cols = ["week", "location", "water_id", "legals", "one_lb", "trophy",
+        cols = ["week", "location", "water_id", "legals", "one_lb", "trophy", "brood",
                 "hatchery", "zone", "first_seen", "last_seen"]
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
