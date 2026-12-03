@@ -45,6 +45,14 @@ jobs:
         continue-on-error: true
         run: python report_tables.py --archive ./archive --waters ./waters.json --out ./archive/stocking_reports.csv
 
+      # Logs every sentence in the archived reports that says surplus hatchery
+      # steelhead went into a lake or pond in the app (not on the schedule; prose
+      # only) into archive/steelhead_lake_releases.csv. A watch log for review in
+      # spring, not app data. Never fails the run.
+      - name: Log steelhead released into lakes
+        continue-on-error: true
+        run: python steelhead_watch.py --archive ./archive --waters ./waters.json --out ./archive/steelhead_lake_releases.csv
+
       # ONE schedule pull, week by week, Jan 1 of LAST year through Dec 31 of
       # NEXT year. Both data files are built from it:
       #   stockings-v2.json -- the whole window, read by version 1.2+
