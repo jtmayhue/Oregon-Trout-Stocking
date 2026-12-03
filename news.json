@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T23:24:46+00:00",
+ "generated": "2026-12-03T17:31:29+00:00",
  "show_days": 14,
  "sources": {
-  "odfw_news": "ok (54)",
+  "odfw_news": "ok (55)",
   "odfw_report": "ok (1)",
   "oha_algae": "ok (50)",
   "wdfw_news": "ok (8)",
@@ -78,6 +78,16 @@
    "date": "2026-12-02",
    "url": "https://www.oregon.gov/oha/ph/healthyenvironments/recreation/harmfulalgaeblooms/pages/blue-greenalgaeadvisories.aspx",
    "_src": "oha_algae"
+  },
+  {
+   "id": "91ca4daaa7d2",
+   "state": "OR",
+   "kind": "news",
+   "source": "ODFW",
+   "title": "Recreational crab fishery closure expands to include Cape Blanco to the California border",
+   "date": "2026-12-02",
+   "url": "https://myodfw.com/news/recreational-crab-fishery-closure-expands-include-cape-blanco-california-border",
+   "_src": "odfw_news"
   },
   {
    "id": "f1d04a9041de",
@@ -197,16 +207,6 @@
    "title": "Chetco and Winchuck anglers can stop bobbing around after ODFW lifts gear restrictions",
    "date": "2026-11-13",
    "url": "https://myodfw.com/news/chetco-and-winchuck-anglers-can-stop-bobbing-around-after-odfw-lifts-gear-restrictions",
-   "_src": "odfw_news"
-  },
-  {
-   "id": "95baa7cea3d8",
-   "state": "OR",
-   "kind": "news",
-   "source": "ODFW",
-   "title": "UPDATE: Leaburg Hatchery closed to public access through Nov. 20",
-   "date": "2026-11-13",
-   "url": "https://myodfw.com/news/update-leaburg-hatchery-closed-public-access-through-nov-20",
    "_src": "odfw_news"
   },
   {
