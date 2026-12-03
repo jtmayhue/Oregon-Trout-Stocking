@@ -185,7 +185,8 @@ def wdfw_news(xml_text: str) -> list[dict]:
 
 _ABBR = {"LK": "Lake", "LKS": "Lakes", "PD": "Pond", "PDS": "Ponds", "CR": "Creek",
          "RES": "Reservoir", "R": "River", "SL": "Slough", "N": "North", "S": "South",
-         "E": "East", "W": "West", "MT": "Mount", "FT": "Fort", "ST": "St."}
+         "E": "East", "W": "West", "MT": "Mount", "FT": "Fort", "ST": "St.",
+         "CO": "County", "PRK": "Park"}
 
 
 def wa_water_name(raw: str) -> str:
