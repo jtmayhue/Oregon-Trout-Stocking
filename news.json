@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:31:29+00:00",
+ "generated": "2026-12-04T02:44:25+00:00",
  "show_days": 14,
  "sources": {
   "odfw_news": "ok (55)",
@@ -230,11 +230,11 @@
    "_src": "wdfw_plants"
   },
   {
-   "id": "179829048cde",
+   "id": "2a0ea99b846f",
    "state": "WA",
    "kind": "stocking",
    "source": "WDFW stocking report",
-   "title": "850 trout stocked at Lewis Co Prk Pond South",
+   "title": "850 trout stocked at Lewis County Park Pond South",
    "date": "2026-11-27",
    "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
    "_src": "wdfw_plants"
@@ -270,11 +270,11 @@
    "_src": "wdfw_news"
   },
   {
-   "id": "6aeb99c2b7f7",
+   "id": "a00fdfb60d91",
    "state": "WA",
    "kind": "stocking",
    "source": "WDFW stocking report",
-   "title": "6,846 trout stocked at Cranberry Lake, Fort Borst Prk Derby and 6 more waters",
+   "title": "6,846 trout stocked at Cranberry Lake, Fort Borst Park Derby and 6 more waters",
    "date": "2026-11-24",
    "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
    "_src": "wdfw_plants"
