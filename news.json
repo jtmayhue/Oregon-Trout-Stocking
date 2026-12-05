@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T22:45:15+00:00",
+ "generated": "2026-12-05T09:49:59+00:00",
  "show_days": 14,
  "sources": {
   "odfw_news": "ok (55)",
   "odfw_report": "ok (1)",
   "oha_algae": "ok (50)",
   "wdfw_news": "ok (8)",
-  "wdfw_plants": "ok (15)"
+  "wdfw_plants": "ok (14)"
  },
  "items": [
   {
@@ -386,16 +386,6 @@
    "source": "WDFW stocking report",
    "title": "1,510 trout stocked at Blackmans Lake, Lake Alice and Lake Desire",
    "date": "2026-11-09",
-   "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
-   "_src": "wdfw_plants"
-  },
-  {
-   "id": "d8c85b55f04d",
-   "state": "WA",
-   "kind": "stocking",
-   "source": "WDFW stocking report",
-   "title": "4,480 trout stocked at Blue Lake and Rainbow Lake",
-   "date": "2026-11-05",
    "url": "https://wdfw.wa.gov/fishing/reports/stocking/trout-plants",
    "_src": "wdfw_plants"
   }
